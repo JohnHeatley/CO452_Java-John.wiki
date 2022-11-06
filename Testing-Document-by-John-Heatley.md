@@ -67,10 +67,8 @@ a value that is not a valid integer.
 | Print Top Songs | plays = 1,000,000,000 | 1 Song Printed | 1 Song Printed | ok |
 
 ## Evaluation
-The student should add five limitations or useful extensions that could be added to the application
+Below are some useful extentions or additions to the program that could be added in the future to aid with different methods as well as add addition features.
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The ability to save the list and be able to come back and update it as and when rather than having to manually fill the list each time
+2. Being able to give each song added an identifier to make them easier to locate in the list
+3. Having individual lists via genre to display only certain types of songs
