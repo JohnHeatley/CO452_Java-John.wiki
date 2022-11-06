@@ -50,21 +50,21 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added |  |  |
+| Add Song | title="Title"<br/>artist="Artist"<br/>plays=99999 | Song added | Song added | ok |
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Remove Song | id = 3 | Song 3 removed |  |  |
-| Remove Song | id = 33 | Error Message |  |  |
+| Remove Song | song name = "Paradise City" | Song "Paradise City" removed | Correct song removed | ok |
+| Remove Song | id = 33 | Error Message | Error Message | ok |
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
-| Print All | choice=3 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000 | 2 Songs Printed |   |   |
-| Print Top Songs | plays = 0 | 10 Songs Printed |   |   |
-| Print Top Songs | plays = 1,000,000,000 | 0 Songs Printed |   |   |
+| Print All | choice=3 | 10 Songs Printed | 10 Songs Printed | ok |
+| Print Top Songs | plays = 100,000,000 | 7 Songs Printed | 7 Songs Printed | ok |
+| Print Top Songs | plays = 0 | 10 Songs Printed | 10 Songs Printed | ok |
+| Print Top Songs | plays = 1,000,000,000 | 1 Song Printed | 1 Song Printed | ok |
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
