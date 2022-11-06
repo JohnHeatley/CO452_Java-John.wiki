@@ -14,7 +14,7 @@ The application has the following features:
 4. Print a list of songs over a given number of plays
 
 ## Testing
-Insert sufficient screen shots to illustrate that all the features work.
+Below are screenshots of each menu feature being tested and shown that it works as intended.
 
 ### Main Menu
 ![MainMenu.png](https://github.com/JohnHeatley/CO452_Java-John/blob/main/images/MainMenu.png)
