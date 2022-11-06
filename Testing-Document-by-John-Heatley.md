@@ -17,19 +17,19 @@ The application has the following features:
 Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
-![Main Menu Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/MainMenu.png)
+![MainMenu.png](https://github.com/JohnHeatley/CO452_Java-John/blob/main/images/MainMenu.png)
 
 ### Main Menu Print All Songs
-![Print All Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintAllSongs.png)
+![MainMenuPrintAllSongs.png](https://github.com/JohnHeatley/CO452_Java-John/blob/main/images/MainMenuPrintAllSongs.png)
 
 ### Add Song
-![Add Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/AddSong.png)
+![MainMenuAddingSong.png](https://github.com/JohnHeatley/CO452_Java-John/blob/main/images/MainMenuAddingSong.png)
 
 ### Delete Song
-![Delete Song Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/DeleteSong.png)
+![MainMenuRemoveSong.png](https://github.com/JohnHeatley/CO452_Java-John/blob/main/images/MainMenuRemoveSong.png)
 
 ### Print Top Songs
-![Print Top Songs Screenshot](https://github.com/DerekPeacock/Friday03/blob/main/images/PrintTopSongs.png)
+![MainMenuPrintTopSongs.png](https://github.com/JohnHeatley/CO452_Java-John/blob/main/images/MainMenuPrintTopSongs.png)
 
 ### Black Box Tests on Menu Choice
 
